@@ -11,7 +11,7 @@
 <p>
   <a href="https://x.com/YangY_0x00"><strong>X</strong> <code>@YangY_0x00</code></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://t.me/YYang666888"><strong>Telegram</strong> <code>@YYang666888</code></a>
+  <a href="https://t.me/YangY_0x00"><strong>Telegram</strong> <code>@YangY_0x00</code></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/jay3-yy/BiliPai"><strong>BiliPai</strong></a>
 </p>
@@ -52,6 +52,14 @@
 
 ---
 
+### Principles
+
+- **原生优先** — 尊重平台规范与渲染管线，不用套壳与 WebView 妥协体验
+- **手感是一等公民** — 物理动效、转场衔接、帧率与焦点恢复，和核心功能同等重要
+- **克制且可删** — 少即是多，没有明确用户价值的配置与代码宁可删掉
+
+---
+
 ### Featured
 
 <table>
@@ -72,9 +80,11 @@
         &nbsp;·&nbsp;
         <a href="https://github.com/jay3-yy/BiliPai/releases">Releases</a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/jay3-yy/BiliPai-TV">BiliPai TV</a>
+        <a href="https://github.com/jay3-yy/BiliPai/wiki">Wiki</a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/jay3-yy/BiliPai-Plugins">Plugins</a>
+        <a href="https://t.me/bilipai666">Telegram 频道</a>
+        &nbsp;·&nbsp;
+        <a href="https://t.me/bilipai888/1">Telegram 交流群</a>
       </p>
     </td>
   </tr>
@@ -89,6 +99,16 @@
 | **[BiliPai-Plugins](https://github.com/jay3-yy/BiliPai-Plugins)** | BiliPai BPX v2 插件市场与签名注册源 | `JavaScript` · `BPX` |
 | **[Douyy](https://github.com/jay3-yy/Douyy)** | 基于 Jetpack Compose、Miuix 与液态玻璃的原生抖音客户端 | `Kotlin` · `Miuix` |
 | **[TiebaMiuix](https://github.com/jay3-yy/TiebaMiuix)** | 基于 Kotlin、Jetpack Compose 与 Miuix 的原生贴吧客户端 | `Kotlin` · `Miuix` |
+
+---
+
+### Latest Releases
+
+<!-- RELEASES:START -->
+- **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.15.6`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.15.6) — `2026-12-27`
+- **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.15.5`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.15.5) — `2026-12-26`
+- **[Compose-Symphony](https://github.com/jay3-yy/Compose-Symphony)** [`1.0.0`](https://github.com/jay3-yy/Compose-Symphony/releases/tag/1.0.0) — `2026-01-25`
+<!-- RELEASES:END -->
 
 ---
 
