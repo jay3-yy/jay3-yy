@@ -104,9 +104,9 @@
 ### Latest Releases
 
 <!-- RELEASES:START -->
+- **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.15.7`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.15.7) — `2026-12-28`
 - **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.15.6`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.15.6) — `2026-12-27`
 - **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.15.5`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.15.5) — `2026-12-26`
-- **[Compose-Symphony](https://github.com/jay3-yy/Compose-Symphony)** [`1.0.0`](https://github.com/jay3-yy/Compose-Symphony/releases/tag/1.0.0) — `2026-01-25`
 <!-- RELEASES:END -->
 
 ---
