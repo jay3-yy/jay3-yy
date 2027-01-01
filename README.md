@@ -104,9 +104,9 @@
 ### Latest Releases
 
 <!-- RELEASES:START -->
+- **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.16.5`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.16.5) — `2027-01-01`
+- **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.16.4`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.16.4) — `2027-01-01`
 - **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.16.3`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.16.3) — `2026-12-31`
-- **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.16.2`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.16.2) — `2026-12-31`
-- **[BiliPai](https://github.com/jay3-yy/BiliPai)** [`v0.16.1`](https://github.com/jay3-yy/BiliPai/releases/tag/v0.16.1) — `2026-12-30`
 <!-- RELEASES:END -->
 
 ---
